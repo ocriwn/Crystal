@@ -1,0 +1,9 @@
+{
+  "name": "Crystal Message",
+  "description": "A messaging app with text, image, and voice/video calling capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
